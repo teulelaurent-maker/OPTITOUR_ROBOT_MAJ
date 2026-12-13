@@ -1,7 +1,6 @@
-
 {
   "Version": "1.0.1.0",
   "UrlTelechargement": "https://github.com/teulelaurent-maker/OPTITOUR_ROBOT_MAJ/releases/download/v.1.0.1.0/OPTITOUR_ROBOT_Setup.zip",
-  "NotesVersion": "Mise à jour d'OPTITOUR_ROBOT : améliorations et corrections."
+  "NotesVersion": "Mise à jour d'OPTITOUR_ROBOT : améliorations et corrections.",
   "Obligatoire": false
 }
